@@ -83,3 +83,5 @@ All resource listings are visible to every visitor and user, including currently
 When an owner accepts a booking, the resource is immediately hidden from public Explore listings. The owner chooses whether to continue sharing it after return. After return OTP verification, a Yes choice automatically republishes the resource; a No choice archives it from public listings. Archived records are retained to preserve booking history and audit integrity.
 
 After updating, run `python manage.py makemigrations marketplace` and `python manage.py migrate` in the backend before starting the server.
+
+LIVE LINK: https://share-loop-tau.vercel.app/
